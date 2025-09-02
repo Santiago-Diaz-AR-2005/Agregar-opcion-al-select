@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-image: linear-gradient(blue, black) ;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+p {
+    color: rgb(255, 255, 255);
+    
+}
+
+.entrada {
+    display: flex;
+    gap: 15px;
+    margin: auto;
+    flex-flow: column;
+    max-width: 300px;
+}
+
+input {
+    background-color: black;
+    color: rgb(196, 23, 23);
+    border-radius: 15px;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 15px;
+    color: black;
+    font-size: 24px;
+
+}
+
+.titulo {
+    background-color: rgb(255, 255, 255);
+    width: 150px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+button{
+    background-color: black;
+    color: rgb(196, 23, 23);
+}
+
+select {
+    background-color: black;
+    color: rgb(196, 23, 23);
+    color: red;
+}
